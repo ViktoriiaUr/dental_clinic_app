@@ -1,0 +1,325 @@
+.admin-schedule-page {
+    font-family: Arial, sans-serif;
+    padding: 30px 40px;
+    max-width: 1100px;
+    margin: 20px auto;
+}
+
+.admin-schedule-page h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0c4a6e;
+    margin-bottom: 20px;
+}
+
+.admin-schedule-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.schedule-table-wrap {
+    overflow-x: auto;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    border-radius: 8px;
+    min-width: 800px;
+}
+
+.schedule-table tr {
+    display: table-row !important;
+}
+
+.schedule-table th,
+.schedule-table td {
+    border: 1px solid #ddd;
+    padding: 10px 4px;
+    text-align: center;
+    display: table-cell !important;
+}
+
+.schedule-table thead th {
+    background: #00bfff;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 12px 4px;
+}
+
+.time-cell {
+    width: 90px;
+    font-weight: 600;
+    background: #f5f7fa;
+    border-color: #00bfff;
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    border-right: 2px solid #d1d5db;
+}
+
+.doctor-header {
+    cursor: pointer;
+}
+
+.cell-off {
+    background: #e6e6e6;
+    color: #777;
+}
+
+.cell-free {
+    background: #e9fbe9;
+    color: #52d652;
+}
+
+.cell-booked {
+    background: #fff0f0;
+    color: #b00;
+}
+
+.info {
+    margin-top: 12px;
+    color: #666;
+}
+
+.date-picker-wrap {
+    display: inline-block;
+    border-radius: 8px;
+    border-color: #00bfff;
+}
+
+.date-picker-input {
+    padding: 8px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.button-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 24px;
+}
+
+.cell-booked-doctor {
+    background: #e9fbe9;
+    color: #52d652;
+}
+
+.cell-booked-me {
+    background: #e9fbe9;
+    color: #00bfff;
+    font-weight: bold;
+}
+
+.cell-free-doctor {
+    background: #fff0f0;
+    color: #b00;
+}
+
+.cell-no-app {
+    background: #f5f7fa;
+    color: #b00;
+}
+
+.btn-small {
+    margin-left: 8px;
+    padding: 6px 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    background: #52d652;
+    color: #fff;
+}
+
+.btn-small.danger {
+    background: #fb6868;
+    color: #fff;
+}
+
+.modal-overlay {
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.modal {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 420px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+}
+
+.form-row {
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+    margin-top: 12px;
+}
+
+.patient-select {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.patient-list {
+    max-height: 200px;
+    overflow: auto;
+    border: 1px solid #eee;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+.patient-item {
+    padding: 6px;
+    border-bottom: 1px solid #f4f4f4;
+    cursor: pointer;
+}
+
+.patient-item:hover {
+    background: #f7fbff;
+}
+
+.no-results {
+    color: #888;
+    padding: 8px;
+}
+
+
+
+.admin-doctor-schedule-page {
+    padding: 24px;
+    font-family: Arial, sans-serif;
+}
+
+.top-row {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    justify-content: space-between;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #0077b6;
+}
+
+.doctor-schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+.doctor-schedule-table th,
+.doctor-schedule-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.time-cell {
+    width: 90px;
+    font-weight: 600;
+    background: #f5f7fa;
+}
+
+.cell-off {
+    background: #e6e6e6;
+    color: #777;
+}
+
+.cell-free {
+    background: #e9fbe9;
+    color: #52d652;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cell-booked {
+    background: #fff0f0;
+    color: #b00;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.patient-name {
+    font-weight: 600;
+}
+
+.btn-add,
+.btn-cancel,
+.btn-save-hours {
+    background: #00bfff;
+    color: #fff;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.btn-cancel {
+    background: #d62828;
+}
+
+.btn-add:hover,
+.btn-cancel:hover,
+.btn-save-hours:hover {
+    opacity: 0.9;
+}
+
+.work-hours-edit {
+    margin-top: 18px;
+    padding: 12px;
+    border: 1px solid #e3e3e3;
+    border-radius: 8px;
+}
+
+.work-hours-inputs {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.work-hours-inputs label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+.hint {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #666;
+}

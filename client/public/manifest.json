@@ -1,0 +1,22 @@
+{
+  "short_name": "Dental Clinic",
+  "name": "Dental Clinic App",
+  "icons": [
+    {
+      "src": "toothFairy.png",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "toothFairy.png",
+      "type": "image/png"
+    },
+    {
+      "src": "toothFairy.png",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}

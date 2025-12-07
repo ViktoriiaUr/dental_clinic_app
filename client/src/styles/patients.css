@@ -1,0 +1,108 @@
+.patients-page {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 30px 40px;
+    font-family: Arial, sans-serif;
+}
+
+.patients-page h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #0c4a6e;
+    margin-bottom: 20px;
+}
+
+.record-details-page h3 {
+    color: #0c4a6e;
+    margin-bottom: 20px;
+}
+
+.patients-list {
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.patients-ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.patient-item {
+    padding: 10px 12px;
+    background: #f7f7f7;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.patient-item:hover {
+    background: #e6e6e6;
+}
+
+.no-results {
+    padding: 10px;
+    color: #777;
+    font-style: italic;
+}
+
+.history-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.history-table th,
+.history-table td {
+    border: 1px solid #dcdcdc;
+    padding: 10px;
+}
+
+.history-table th {
+    background: #f0f3f5;
+}
+
+.btn-details,
+.btn-act,
+.btn-cancel {
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-details {
+    background: #4da3ff;
+    color: white;
+}
+
+.btn-act {
+    background: #4caf50;
+    color: white;
+}
+
+.btn-cancel {
+    background: #ff4d4d;
+    color: white;
+}
+
+.btn-details:hover,
+.btn-act:hover,
+.btn-cancel:hover {
+    opacity: 0.85;
+}
+
+.disabled {
+    color: #888;
+}
